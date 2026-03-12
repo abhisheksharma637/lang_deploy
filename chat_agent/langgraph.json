@@ -1,0 +1,9 @@
+{
+  "python_version": "3.12",
+  "package_manager": "uv",
+  "dependencies": ["."],
+  "graphs": {
+    "chat_agent": "./agent.py:agent"
+  },
+  "env": ".env_rev" 
+}
